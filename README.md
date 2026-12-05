@@ -1,4 +1,5 @@
-# Aurore Player　for Norrsken Linux
+# Aurore Player　for Norrsken Linux　Weather data by Open-Meteo.com
+
 
 Linux 向けの音声プレーヤーです。Rust（iced + rodio）で書かれています。
 
